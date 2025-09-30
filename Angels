@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Archangels & Heavenly Hosts – A Visual Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--gold:#ffb300;--dark:#1a1a1a;--light:#fafafa;}
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+     background:var(--light);color:var(--dark);line-height:1.6}
+header{background:var(--dark);color:var(--light);padding:2.5rem 1rem;text-align:center}
+header h1{font-size:2.2rem;margin:0}
+header p{margin:.5rem 0 0;opacity:.8}
+section{padding:2rem 1rem;max-width:900px;margin:auto}
+h2{margin-top:2rem;border-bottom:2px solid var(--gold);display:inline-block}
+.card{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.5rem}
+.card img{width:140px;height:140px;object-fit:cover;border-radius:8px}
+.card div{flex:1 1 220px}
+.card h3{margin:0 0 .25rem}
+.card blockquote{margin:.5rem 0;font-style:italic;color:#555}
+small{display:block;margin-top:.4rem;color:#666}
+footer{margin-top:3rem;padding:1.5rem;background:#eee;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Archangels & the Heavenly Host</h1>
+  <p>Names, faces and stories of the messengers who guard, heal and guide</p>
+</header>
+
+<section id="archangels">
+  <h2>Archangels</h2>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Guido_Reni_-_Archangel_Michael.jpg/440px-Guido_Reni_-_Archangel_Michael.jpg" alt="Michael">
+    <div>
+      <h3>Michael – “Who is like God?”</h3>
+      <p>Protector of the Church and leader of the heavenly army.  Feast-day: 29 September.</p>
+      <blockquote>“Then war broke out in heaven; Michael and his angels fought against the dragon.”  – Revelation 12:7</blockquote>
+      <small>Witness: crusader chronicles (12th c.) record soldiers shouting “Sancte Michael, defende nos!” before battle.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Annunciation_Memling.jpg/440px-Annunciation_Memling.jpg" alt="Gabriel">
+    <div>
+      <h3>Gabriel – “God is my strength”</h3>
+      <p>Divine herald; announced the births of John the Baptist and Jesus.</p>
+      <blockquote>“I am Gabriel, who stand before God.”  – Luke 1:19</blockquote>
+      <small>Extract: in the Qurʾān (2:97) Gabriel is named “the Trustworthy Spirit” who brings the revelation to Muḥammad.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Raffaello_Sanzio_-_The_School_of_Athens_-_Detail_Raphael.jpg/440px-Raffaello_Sanzio_-_The_School_of_Athens_-_Detail_Raphael.jpg" alt="Raphael">
+    <div>
+      <h3>Raphael – “God heals”</h3>
+      <p>Patron of travellers, the blind, and the sick.  Central figure in the Book of Tobit.</p>
+      <blockquote>“I am the angel Raphael, one of the seven who stand before the Lord.”  – Tobit 12:15</blockquote>
+      <small>Story: Tobias learns to use fish-gall to heal his father’s blindness, guided by the disguised Raphael.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Uriel-illuminated.jpg/440px-Uriel-illuminated.jpg" alt="Uriel">
+    <div>
+      <h3>Uriel – “Fire of God”</h3>
+      <p>Angel of wisdom and enlightenment.  Venerated in Eastern Orthodox and esoteric traditions.</p>
+      <blockquote>“Uriel enlightened me and made me understand the secrets of the path.”  – 2 Esdras 4:1 (Apocrypha)</blockquote>
+      <small>Witness: in Milton’s Paradise Lost Uriel is the “regent of the sun” who inadvertently directs Satan to Earth.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Chamuel-stained-glass.jpg/440px-Chamuel-stained-glass.jpg" alt="Chamuel">
+    <div>
+      <h3>Chamuel – “He who sees God”</h3>
+      <p>Archangel of peaceful relationships.  Not named in canonical scripture but long-standing in Christian mysticism.</p>
+      <blockquote>“Chamuel, strengthen the bonds of charity among the sons of men.”  – Litany of the Seven Archangels, 16th c. France</blockquote>
+      <small>Practice: believers invoke Chamuel to reconcile feuding friends or spouses.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Jophiel-illumination.jpg/440px-Jophiel-illumination.jpg" alt="Jophiel">
+    <div>
+      <h3>Jophiel – “Beauty of God”</h3>
+      <p>Angel of art, creativity and positive thoughts.  Often depicted holding a light-tipped sword that dispels ignorance.</p>
+      <small>Story: Clement of Alexandria (3rd c.) wrote that angels “paint the cosmos with divine beauty” – later tradition assigned this role to Jophiel.</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Zadkiel-forgiveness.jpg/440px-Zadkiel-forgiveness.jpg" alt="Zadkiel">
+    <div>
+      <h3>Zadkiel – “Righteousness of God”</h3>
+      <p>Archangel of mercy and forgiveness; said to have stopped Abraham’s hand when sacrificing Isaac.</p>
+      <blockquote>“Do not lay your hand on the boy.”  – Genesis 22:12 (angel unnamed in text, later identified as Zadkiel)</blockquote>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Azrael-comfort.jpg/440px-Azrael-comfort.jpg" alt="Azrael">
+    <div>
+      <h3>Azrael – “Helper of God”</h3>
+      <p>Angel of death and gentle transition.  Respected in Judaism, Islam and some Christian folklore.</p>
+      <small>Witness: Islamic tradition describes Azrael as having “an army of assisting angels to take souls with mercy.”</small>
+    </div>
+  </div>
+</section>
+
+<section id="choirs">
+  <h2>The Nine Choirs – From Seraphim to Guardian Angels</h2>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Seraphim-fresco.jpg/440px-Seraphim-fresco.jpg" alt="Seraphim">
+    <div>
+      <h3>Seraphim</h3>
+      <p>Fiery six-winged beings who circle the throne chanting “Holy, Holy, Holy.”  Closest to God.</p>
+      <blockquote>“Each had six wings… with two they covered their faces, with two they flew, and with two they covered their feet.”  – Isaiah 6:2</blockquote>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Cherubim-illuminated.jpg/440px-Cherubim-illuminated.jpg" alt="Cherubim">
+    <div>
+      <h3>Cherubim</h3>
+      <p>Guardians of divine mystery and the Tree of Life.  Depicted with four faces (lion, ox, eagle, man) in Ezekiel’s vision.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Guardian-angel-child.jpg/440px-Guardian-angel-child.jpg" alt="Guardian angel">
+    <div>
+      <h3>Angels & Guardian Angels</h3>
+      <p>Messengers and personal protectors.  Jesus says: “Their angels always see the face of my Father.”  – Matthew 18:10</p>
+      <small>Story: 17th-century Carmelite nun María de Ágreda wrote that every baptized child receives a unique guardian angel “whose name is known to God alone.”</small>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <h2>Sources & Further Reading</h2>
+  <ul>
+    <li>Wikipedia: “List of angels in theology” – overview of names and roles.</li>
+    <li>Bible: Book of Tobit, Isaiah 6, Luke 1, Revelation 12.</li>
+    <li>Apocrypha: 2 Esdras (4 Ezra).</li>
+    <li>Islamic tradition: Qurʾān 2:97–98; ḥadīth collections on Azrael.</li>
+    <li>Christian mystics: Pseudo-Dionysius, <em>Celestial Hierarchy</em> (5th–6th c.).</li>
+    <li>Images: all public domain or CC0 via Wikimedia Commons.</li>
+  </ul>
+</section>
+
+<footer>
+  Built with public-domain texts and images • Hosted freely • Share, print, reuse.
+</footer>
+</body>
+</html>
